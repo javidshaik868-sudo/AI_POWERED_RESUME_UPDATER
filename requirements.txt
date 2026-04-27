@@ -1,0 +1,15 @@
+streamlit
+faiss-cpu
+pandas
+numpy
+python-docx
+PyPDF2
+sentence-transformers
+google-api-python-client
+gspread
+oauth2client
+groq
+
+
+
+ 

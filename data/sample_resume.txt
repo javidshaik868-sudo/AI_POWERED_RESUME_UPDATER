@@ -1,0 +1,5 @@
+Name: Rahul Sharma
+Email: rahul@gmail.com
+Phone: 9876543210
+Skills: Python, Django, SQL
+Experience: 3 years
